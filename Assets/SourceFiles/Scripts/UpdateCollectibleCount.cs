@@ -26,29 +26,17 @@ public class UpdateCollectibleCount : MonoBehaviour
     {
         int totalCollectibles = 0;
 
-        // Check and count objects of type Collectible
-        Type collectibleType = Type.GetType("Collectible");
-        if (collectibleType != null)
-        {
-#if UNITY_6000_3_OR_NEWER
-            totalCollectibles += FindObjectsByType(collectibleType).Length;
+        // Hitung objek berbasi script Pickup yang ada di scene
+#if UNITY_6000_0_OR_NEWER
+        totalCollectibles = FindObjectsByType<Pickup>(FindObjectsSortMode.None).Length;
 #else
-            totalCollectibles += FindObjectsByType(collectibleType, FindObjectsSortMode.None).Length;
+        totalCollectibles = FindObjectsOfType<Pickup>().Length;
 #endif
-        }
-
-        // Optionally, check and count objects of type Collectible2D as well if needed
-        Type collectible2DType = Type.GetType("Collectible2D");
-        if (collectible2DType != null)
-        {
-#if UNITY_6000_3_OR_NEWER
-            totalCollectibles += FindObjectsByType(collectible2DType).Length;
-#else
-            totalCollectibles += FindObjectsByType(collectible2DType, FindObjectsSortMode.None).Length;
-#endif
-        }
 
         // Update the collectible count display
-        collectibleText.text = $"Collectibles remaining: {totalCollectibles}";
+        if (collectibleText != null)
+        {
+            collectibleText.text = $"Collectibles remaining: {totalCollectibles}";
+        }
     }
 }

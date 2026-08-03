@@ -1,0 +1,13 @@
+Taruh/download gambar dengan nama berikut di folder ini:
+
+Apel.jpg
+Kucing.jpg
+Tas.jpg
+Anjing.jpg
+Rusa.jpg
+Ayam.jpg
+Kuda.jpg
+Harimau.jpg
+
+Kalau download format .png juga boleh, tapi lebih aman pakai .jpg foto asli.
+Jangan pakai PNG transparan/cutout polos untuk AR target.

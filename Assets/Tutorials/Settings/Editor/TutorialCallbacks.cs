@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEditor;
 using UnityEngine.Rendering.Universal;
 using Unity.Tutorials.Core.Editor;
@@ -134,7 +134,7 @@ public class TutorialCallbacks : ScriptableObject
 
         if (objectToEnable != null)
         {
-            objectToEnable.SetActive(false);
+            objectToEnable.SetActive(true);
             Debug.Log($"GameObject '{objectName}' has been enabled.");
         }
         else

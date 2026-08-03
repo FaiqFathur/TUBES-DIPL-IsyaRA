@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: IsyaRaImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4637170829556447200
+  m_GuidHigh: 13805056014693607851
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5015846466816372136
+      m_GuidHigh: 9234082526998017922
+    m_SerializedTextureGuid:
+      m_GuidLow: 6418975539599693034
+      m_GuidHigh: 12158386669530021369
+    m_Size: {x: 0.5, y: 0.33333334}
+    m_SpecifySize: 1
+    m_Name: Kucing
+    m_Texture: {fileID: 2800000, guid: 7bc2d4eac83e5914f97d2e0f4244bba8, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5605250920780724675
+      m_GuidHigh: 3539737725850001316
+    m_SerializedTextureGuid:
+      m_GuidLow: 18249829940285303073
+      m_GuidHigh: 6653087059583643930
+    m_Size: {x: 0.1, y: 0.1498008}
+    m_SpecifySize: 1
+    m_Name: Anjing
+    m_Texture: {fileID: 2800000, guid: 91fe69216ba3fd441a313b5e6e83545c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5461750053831828638
+      m_GuidHigh: 17769030540360413092
+    m_SerializedTextureGuid:
+      m_GuidLow: 843317033204102991
+      m_GuidHigh: 188950571259717288
+    m_Size: {x: 0.1, y: 0.14936082}
+    m_SpecifySize: 1
+    m_Name: Rusa
+    m_Texture: {fileID: 2800000, guid: a52ab74f105f0bb4a8e60a208b499f02, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5665572372512873051
+      m_GuidHigh: 15738901391180561585
+    m_SerializedTextureGuid:
+      m_GuidLow: 15466582245501199020
+      m_GuidHigh: 12491029304336421930
+    m_Size: {x: 0.1, y: 0.06666667}
+    m_SpecifySize: 1
+    m_Name: Ayam
+    m_Texture: {fileID: 2800000, guid: 587662ac569bd6a42a94f7d3f80c59ad, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5487236291462062160
+      m_GuidHigh: 9713635764775493051
+    m_SerializedTextureGuid:
+      m_GuidLow: 16588159340026429879
+      m_GuidHigh: 641023435808819225
+    m_Size: {x: 0.1, y: 0.06665929}
+    m_SpecifySize: 1
+    m_Name: Kuda
+    m_Texture: {fileID: 2800000, guid: 2bda81b7fb08e63419c815286b5fe508, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5070195168911850080
+      m_GuidHigh: 5402826442676935554
+    m_SerializedTextureGuid:
+      m_GuidLow: 1018998394208623964
+      m_GuidHigh: 10788446732898382056
+    m_Size: {x: 0.1, y: 0.06776598}
+    m_SpecifySize: 1
+    m_Name: Harimau
+    m_Texture: {fileID: 2800000, guid: 017f9d5c35a40e24e8b0a1d82443b895, type: 3}
